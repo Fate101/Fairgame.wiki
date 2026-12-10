@@ -65,7 +65,7 @@ Save and exit.
 
 If you play Epic games, download the **Epic Games Launcher AppImage** from the Epic website now and leave it in your **Downloads** folder. fairgame finds it there during setup and adds it to your app menu, including the link that lets browser sign-in return to the launcher.
 
-You can also do this later. See [[After setup](https://claude.ai/chat/d442d7ae-3960-4873-9d11-617f0ef87303#after-setup-everyday-use)](#after-setup-everyday-use).
+You can also do this later. See [After setup](https://claude.ai/chat/d442d7ae-3960-4873-9d11-617f0ef87303#after-setup-everyday-use).
 
 ---
 
