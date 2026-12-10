@@ -294,4 +294,4 @@ That repairs whatever it can and tells you what's left. A yellow **!** line is a
 | An update broke something | `fairgame rollback` for the kernel, or `fairgame snapshot` to restore the whole system |
 | Epic sign-in in the browser doesn't return to the launcher | `fairgame launcher --own` |
 
-Still stuck? [[Open an issue](https://github.com/Fate101/Fairgame/issues)](https://github.com/Fate101/Fairgame/issues) and include the output of `fairgame check`.
+Still stuck? [Open an issue](https://github.com/Fate101/Fairgame/issues) and include the output of `fairgame check`.
