@@ -65,7 +65,7 @@ Save and exit.
 
 If you play Epic games, download the **Epic Games Launcher AppImage** from the Epic website now and leave it in your **Downloads** folder. fairgame finds it there during setup and adds it to your app menu, including the link that lets browser sign-in return to the launcher.
 
-You can also do this later. See [After setup](https://claude.ai/chat/d442d7ae-3960-4873-9d11-617f0ef87303#after-setup-everyday-use).
+You can also do this later. See [[After setup](https://claude.ai/chat/d442d7ae-3960-4873-9d11-617f0ef87303#after-setup-everyday-use)](#after-setup-everyday-use).
 
 ---
 
@@ -294,4 +294,4 @@ That repairs whatever it can and tells you what's left. A yellow **!** line is a
 | An update broke something | `fairgame rollback` for the kernel, or `fairgame snapshot` to restore the whole system |
 | Epic sign-in in the browser doesn't return to the launcher | `fairgame launcher --own` |
 
-Still stuck? [Open an issue](https://github.com/Fate101/Fairgame/issues) and include the output of `fairgame check`.
+Still stuck? [[Open an issue](https://github.com/Fate101/Fairgame/issues)](https://github.com/Fate101/Fairgame/issues) and include the output of `fairgame check`.
