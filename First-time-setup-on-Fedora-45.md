@@ -1,32 +1,4 @@
-<html><head></head><body><p>This guide takes you from a <strong>fresh install of Fedora 45</strong> to playing Easy Anti-Cheat games (like Fortnite) with fairgame. Allow about <strong>30–45 minutes</strong>, most of it waiting for downloads.</p>
-<blockquote>
-<p><strong>Read Step 10 before you start.</strong> After the first reboot a blue screen appears for only a few seconds, and you need to be at the PC to deal with it.</p>
-</blockquote>
-<hr>
-<h2>What you need</h2>
-<ul>
-<li><strong>Fedora 45</strong> (Workstation or KDE), installed with the default settings. The default Btrfs layout is what lets fairgame take snapshots before updates.</li>
-<li><strong>A wired or stable internet connection.</strong> The setup downloads a few gigabytes.</li>
-<li><strong>A graphics card that's supported:</strong>
-<ul>
-<li>AMD and Intel: any card Fedora supports.</li>
-<li>NVIDIA: GTX 900 series or newer. RTX cards and GTX 16 series use NVIDIA's open driver. GTX 900 and GTX 10 series use the closed 580-series driver. Cards older than the GTX 900 series can't be used with Easy Anti-Cheat.</li>
-</ul>
-</li>
-<li><strong>About 10 minutes in your PC's firmware settings</strong> (often called the BIOS). Step 1 covers this.</li>
-</ul>
-<hr>
-<h2>Step 1 — Check your firmware settings (recommended first)</h2>
-<p>Easy Anti-Cheat needs three firmware features. Turning them on now saves a trip into the firmware later. Restart, then press the firmware key while the PC starts (usually <strong>Del</strong>, <strong>F2</strong> or <strong>F12</strong>). The names vary by manufacturer:</p>
-
-Setting | What it's usually called
--- | --
-Secure Boot | Secure Boot → Enabled, with Standard / Windows UEFI keys
-TPM 2.0 | AMD: fTPM · Intel: PTT or Intel Platform Trust Technology
-IOMMU | AMD: IOMMU or AMD-Vi · Intel: VT-d
-
-
-<p>Still stuck? <a href="https://github.com/Fate101/Fairgame/issues">Open an issue</a> and include the output of <code>fairgame check</code>.</p></body></html>This guide takes you from a **fresh install of Fedora 45** to playing Easy Anti-Cheat games (like Fortnite) with fairgame. Allow about **30–45 minutes**, most of it waiting for downloads.
+This guide takes you from a **fresh install of Fedora 45** to playing Easy Anti-Cheat games (like Fortnite) with fairgame. Allow about **30–45 minutes**, most of it waiting for downloads.
 
 > **Read Step 10 before you start.** After the first reboot a blue screen appears for only a few seconds, and you need to be at the PC to deal with it.
 
@@ -65,7 +37,7 @@ Save and exit.
 
 If you play Epic games, download the **Epic Games Launcher AppImage** from the Epic website now and leave it in your **Downloads** folder. fairgame finds it there during setup and adds it to your app menu, including the link that lets browser sign-in return to the launcher.
 
-You can also do this later. See [[After setup](https://claude.ai/chat/d442d7ae-3960-4873-9d11-617f0ef87303#after-setup-everyday-use)](#after-setup-everyday-use).
+You can also do this later. See [After setup](#after-setup-everyday-use).
 
 ---
 
@@ -294,4 +266,4 @@ That repairs whatever it can and tells you what's left. A yellow **!** line is a
 | An update broke something | `fairgame rollback` for the kernel, or `fairgame snapshot` to restore the whole system |
 | Epic sign-in in the browser doesn't return to the launcher | `fairgame launcher --own` |
 
-Still stuck? [[Open an issue](https://github.com/Fate101/Fairgame/issues)](https://github.com/Fate101/Fairgame/issues) and include the output of `fairgame check`.
+Still stuck? [Open an issue](https://github.com/Fate101/Fairgame/issues) and include the output of `fairgame check`.
